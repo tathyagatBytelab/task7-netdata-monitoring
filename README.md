@@ -4,11 +4,12 @@
 ```
 task7-netdata-monitoring/
 ├── screenshots/
-│ ├── cpu.png # CPU usage chart
-│ ├── memory.png # Memory usage chart
-│ ├── disk.png # Disk usage chart
-│ ├── docker.png # Docker container metrics chart
-└── README.md # Documentation for the task
+│ ├── 1.png # System & CPU Usage
+│ ├── 2.png # Memory Usage
+│ ├── 3.png # Disk Usage
+│ ├── 4.png # Container & VM cgroups
+│ ├── 5.png # Docker Metrics
+└── README.md
 ```
 
 ---
